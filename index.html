@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Blast Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕹️ Block Blast</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">현재 점수</span>
+                    <span class="value" id="currentScore">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">최고 점수</span>
+                    <span class="value" id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="game-board" id="gameBoard"></div>
+            <div class="next-blocks" id="nextBlocks">
+                <h3>다음 블록</h3>
+                <div class="next-preview" id="nextPreview"></div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="resetBtn" class="btn btn-primary">새 게임</button>
+            <button id="pauseBtn" class="btn btn-secondary">일시정지</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
